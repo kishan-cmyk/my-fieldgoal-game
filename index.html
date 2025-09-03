@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Field Goal Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="scoreboard">
+            <div class="score-item">
+                <span>Attempts Left:</span>
+                <span id="attempts-left">3</span>
+            </div>
+            <div class="score-item">
+                <span>Successful Kicks:</span>
+                <span id="successful-kicks">0</span>
+            </div>
+            <div class="score-item">
+                <span>Status:</span>
+                <span id="power-meter">Ready</span>
+            </div>
+        </div>
+        
+        <div id="game-message" class="hidden">
+            <div id="message-content"></div>
+            <button id="restart-button">Play Again</button>
+        </div>
+        
+        <div id="instructions">
+            <p>Click and drag to aim the football!</p>
+            <p>Any swipe will reach the goal - precision is key!</p>
+            <p>Get the ball through the narrow posts to score!</p>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
